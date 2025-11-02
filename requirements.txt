@@ -1,0 +1,35 @@
+# Core scientific stack
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Deep learning frameworks
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+
+# YOLOv8 (Ultralytics) - stable release
+ultralytics==8.2.103
+
+# DeepSORT tracking
+filterpy==1.4.5
+lapx==0.5.5
+
+# Computer vision
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+
+# Machine learning / driver behavior models
+scikit-learn==1.5.1
+tensorflow==2.16.1
+keras==3.3.3
+
+# Reinforcement learning (optional)
+gym==0.26.2
+stable-baselines3==2.3.2
+
+# Utility
+tqdm==4.66.5
+pyyaml==6.0.2
