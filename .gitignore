@@ -1,0 +1,14 @@
+# Ignore Python cache folders
+__pycache__/
+
+# Ignore YOLO model weights
+*.pt
+
+# Ignore virtual environment
+venv/
+
+# Optional: Ignore temporary files
+*.pyc
+*.pyo
+*.log
+.DS_Store
